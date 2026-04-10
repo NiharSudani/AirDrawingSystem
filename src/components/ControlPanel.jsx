@@ -29,6 +29,14 @@ const GithubIcon = ({ size = 20 }) => (
   </svg>
 );
 
+const LinkedInIcon = ({ size = 20 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+    <rect x="2" y="9" width="4" height="12" />
+    <circle cx="4" cy="4" r="2" />
+  </svg>
+);
+
 const COLORS = [
   '#00ffff', // Neon Cyan
   '#ff00ff', // Neon Pink
@@ -200,7 +208,7 @@ const ControlPanel = ({
         justifyContent: 'center',
       }}>
         <a
-          href="https://www.instagram.com/code.akshat.in/"
+          href="https://www.instagram.com/nihar_sudani/"
           target="_blank"
           rel="noopener noreferrer"
           style={{
@@ -215,7 +223,7 @@ const ControlPanel = ({
           <InstagramIcon size={20} />
         </a>
         <a
-          href="https://github.com/Axshatt"
+          href="https://github.com/NiharSudani"
           target="_blank"
           rel="noopener noreferrer"
           style={{
@@ -229,14 +237,21 @@ const ControlPanel = ({
         >
           <GithubIcon size={20} />
         </a>
-        <span style={{
-          fontSize: '10px',
-          color: 'rgba(255, 255, 255, 0.35)',
-          fontWeight: 500,
-          letterSpacing: '0.05em',
-        }}>
-          @code.akshat.in
-        </span>
+        <a
+          href="https://www.linkedin.com/in/niharkumar-sudani/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            color: 'rgba(255, 255, 255, 0.6)',
+            transition: 'color 0.2s, transform 0.2s',
+            display: 'flex',
+            alignItems: 'center',
+          }}
+          onMouseEnter={e => { e.currentTarget.style.color = '#0A66C2'; e.currentTarget.style.transform = 'scale(1.2)'; }}
+          onMouseLeave={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.6)'; e.currentTarget.style.transform = 'scale(1)'; }}
+        >
+          <LinkedInIcon size={20} />
+        </a>
       </div>
     </div>
   );
